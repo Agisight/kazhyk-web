@@ -1,0 +1,35 @@
+{
+    "name": "Кажык — Тувинская традиционная игра",
+    "short_name": "Кажык",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0d1410",
+    "theme_color": "#141f17",
+    "description": "Традиционная тувинская игра в бабки (костяшки) с 3D-физикой и аутентичной озвучкой.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
