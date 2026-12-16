@@ -89064,7 +89064,7 @@ s=p}for(;;)switch(s){case 0:if(!n.w){s=1
 break}if(n.y){s=1
 break}p=4
 n.y=!0
-m=a?"audio/2shu.mp3":"audio/1shu.mp3"
+m=a?"audio/voice_win_tergiin.mp3":"audio/voice_fail_khalalyyn.mp3"
 s=7
 return A.p(n.f.jI(new A.ks(m,null),0.95),$async$rd)
 case 7:l=a?3900:3400
